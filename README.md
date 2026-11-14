@@ -38,7 +38,7 @@ Along the way, I'm working on the pieces that make software genuinely useful: as
 <br/>
 
 <!-- ===================== WHAT I DO ===================== -->
-## ⚡ What I Bring to the Table
+## ⚡ What I Bring to the Table 
 
 <table width="100%">
 <tr>
