@@ -73,9 +73,9 @@ Efficient algorithms, low-level system structures, and scalable software solutio
 <td width="50%" valign="top">🔹 <b>ProjectSphere</b><br/>
 Enterprise project lifecycle governance platform for NESPAK ensuring rigorous contract compliance, multi-disciplinary engineering oversight, and auditable delivery workflows.
 <br/><br/>
-• End-to-end lifecycle governance from requirement elicitation to verified deployment<br/>
-• Enforced separation of duties across 10 specialized engineering and management roles<br/>
-• Real-time delivery analytics, burndown telemetry, and immutable compliance audit logs<br/><br/>
+✅ End-to-end lifecycle governance from requirement elicitation to verified deployment<br/>
+⚡ Enforced separation of duties across 10 specialized engineering and management roles<br/>
+🔐 Real-time delivery analytics, burndown telemetry, and immutable compliance audit logs<br/><br/>
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white"/>  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
 <br/><br/>
 <a href="https://github.com/shahmeer-pro/ProjectSphere">Explore the code →</a>
