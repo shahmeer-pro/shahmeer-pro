@@ -1,5 +1,5 @@
 <!-- ===================== HEADER BANNER ===================== -->
-<div align="center">
+<div align="center"> 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Shah%20Meer&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%7C%20Backend%20and%20AI%20Systems&descSize=18&descAlignY=60&descColor=9fb3c8" alt="Shah Meer banner" width="100%"/>
 
