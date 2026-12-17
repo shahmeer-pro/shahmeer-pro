@@ -350,7 +350,7 @@ text {
         <rect x="890" y="87" width="10" height="24" rx="3" fill="#FF5A5E"/>
         <text x="912" y="95" font-size="12" font-weight="400" fill="#A98F8B">Total Contributions</text>
         <text x="912" y="114" font-size="12" font-weight="400" fill="#A98F8B">2025-12-14 - 2026-12-17</text>
-        <text x="1224" y="106" text-anchor="end" font-size="18" font-weight="700" fill="#FBF3EC">826</text>
+        <text x="1224" y="106" text-anchor="end" font-size="18" font-weight="700" fill="#FBF3EC">827</text>
       </g>
     
       <g class="pop-14">
