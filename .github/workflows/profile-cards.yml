@@ -33,7 +33,7 @@ jobs:
 
       - name: Fetch GitHub data
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
         run: node profile/fetch.mjs
 
       - name: Render SVG cards and README
