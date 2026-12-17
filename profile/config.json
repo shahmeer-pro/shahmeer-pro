@@ -1,0 +1,115 @@
+{
+  "githubUsername": "shahmeer-pro",
+  "headerName": "MEER",
+  "role": "Software Engineer | Backend, AI Systems & Modern Web",
+  "location": "LAHORE, PAKISTAN",
+  "avatar": "avatar.jpg",
+  "about": [
+    {
+      "message": "building scalable backend architectures & AI systems",
+      "date": "today"
+    },
+    {
+      "message": "crafting intelligent systems with Python & FastAPI",
+      "date": "this week"
+    },
+    {
+      "message": "shipped ProjectSphere & Nexus-Stream",
+      "date": "last month"
+    },
+    {
+      "message": "init: started CS @ UET Lahore",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "AWS", "icon": "amazonwebservices" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "ProjectSphere",
+      "url": "https://github.com/shahmeer-pro/ProjectSphere",
+      "description": "Enterprise project lifecycle governance platform for NESPAK with auditable workflows.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "FastAPI", "PostgreSQL"]
+    },
+    {
+      "name": "Nexus-Stream",
+      "url": "https://github.com/shahmeer-pro/Nexus-Stream",
+      "description": "High-performance asynchronous data streaming and real-time analytics pipeline.",
+      "language": "Python",
+      "tags": ["FastAPI", "PostgreSQL", "Docker"]
+    },
+    {
+      "name": "Teamflow",
+      "url": "https://github.com/shahmeer-pro/Teamflow",
+      "description": "Seamless workspace for team productivity, live chat, and cloud file sharing.",
+      "language": "Python",
+      "tags": ["Redis", "WebSockets", "AWS"]
+    },
+    {
+      "name": "spendly",
+      "url": "https://github.com/shahmeer-pro/spendly",
+      "description": "Smart expense tracking and financial analytics application with forecasting.",
+      "language": "TypeScript",
+      "tags": ["React", "TypeScript", "PostgreSQL"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@clickbyshaimo",
+      "url": "https://instagram.com/clickbyshaimo",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@shahmeer-pro",
+      "url": "https://github.com/shahmeer-pro",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/shahmeer-dev",
+      "url": "https://www.linkedin.com/in/shahmeer-dev",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "shah.meer.pro97@gmail.com",
+      "url": "mailto:shah.meer.pro97@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
