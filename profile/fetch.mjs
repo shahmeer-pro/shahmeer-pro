@@ -22,6 +22,7 @@ const GRAPHQL_QUERY = `
         totalCount
       }
       contributionsCollection {
+        hasAnyRestrictedContributions
         totalCommitContributions
         restrictedContributionsCount
         totalPullRequestContributions
@@ -154,7 +155,10 @@ async function main() {
 
   await fs.mkdir(DATA_DIR, { recursive: true });
   await fs.writeFile(OUTPUT_PATH, JSON.stringify(output, null, 2) + '\n', 'utf8');
-  console.log(`Saved GitHub data for @${user.login} to ${path.relative(ROOT_DIR, OUTPUT_PATH)}`);
+  console.log(
+    `Saved GitHub data for @${user.login}: ${output.calendar.totalContributions} contributions ` +
+    `(commits: ${commits}, restricted: ${cc?.restrictedContributionsCount ?? 0}, hasRestricted: ${cc?.hasAnyRestrictedContributions ?? false})`
+  );
 }
 
 main().catch((err) => {
