@@ -111,7 +111,7 @@ async function main() {
 
     jobs.push({
       file: `header-${mode}.svg`,
-      render: () => renderHeaderCard({ config, avatarGrid, theme, mode }),
+      render: () => renderHeaderCard({ config, avatarGrid, data, theme, mode }),
     });
     jobs.push({
       file: `about-${mode}.svg`,

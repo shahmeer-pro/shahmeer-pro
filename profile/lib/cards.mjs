@@ -25,7 +25,7 @@ function sampleBadge(theme, x, y) {
 /**
  * 1. Header Card (1280x420)
  */
-export async function renderHeaderCard({ config, avatarGrid, theme, mode }) {
+export async function renderHeaderCard({ config, avatarGrid, data, theme, mode }) {
   const width = 1280;
   const height = 420;
   const shades = buildSevenShades(theme.squares);
@@ -67,19 +67,27 @@ export async function renderHeaderCard({ config, avatarGrid, theme, mode }) {
     }
   }
 
-  // Name pixel grid on the right (padded 11 rows x 40 cols)
+  // Name pixel grid on the right backed by the real 53-week contribution graph
   const nameRows = nameMatrix.length; // 7
   const nameCols = nameMatrix[0].length;
-  const gridCols = Math.max(40, nameCols + 4);
-  const gridRows = 11;
+  const weeks = data?.calendar?.weeks || [];
+  const gridCols = Math.max(53, nameCols + 4);
+  const gridRows = 9; // 1 padding row top + 7 contribution days + 1 padding row bottom
   const padLeft = Math.floor((gridCols - nameCols) / 2);
-  const padTop = Math.floor((gridRows - nameRows) / 2);
+  const padTop = 1;
 
-  const gPitch = 18.5;
-  const gSquare = 15;
+  const gPitch = 15;
+  const gSquare = 12;
   const gX0 = 428;
-  const gY0 = 44;
-  const rng = createRng(`header-${config.headerName}-${mode}`);
+  const gY0 = 72;
+
+  const levelToBgIdx = {
+    NONE: 0,
+    FIRST_QUARTILE: 1,
+    SECOND_QUARTILE: 2,
+    THIRD_QUARTILE: 2,
+    FOURTH_QUARTILE: 3,
+  };
 
   const gridSquares = [];
   const nameCssRules = [];
@@ -93,8 +101,9 @@ export async function renderHeaderCard({ config, avatarGrid, theme, mode }) {
       const isName =
         mr >= 0 && mr < nameRows && mc >= 0 && mc < nameCols && nameMatrix[mr][mc];
 
-      const randLevel = rng() > 0.72 ? 2 : rng() > 0.45 ? 1 : 0;
-      const bgFill = theme.squares[randLevel];
+      const day = mr >= 0 && mr < 7 ? weeks[c]?.contributionDays?.[mr] : null;
+      const bgLevel = day ? (levelToBgIdx[day.contributionLevel] ?? 0) : 0;
+      const bgFill = theme.squares[bgLevel];
 
       if (isName) {
         // Starts as random contribution square, lights up left-to-right, then soft light sweeps across
