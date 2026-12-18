@@ -110,7 +110,10 @@ const server = http.createServer(async (req, res) => {
     if (urlPath.startsWith('/cards/') && urlPath.endsWith('.svg')) {
       const file = path.basename(urlPath);
       const svg = await fs.readFile(path.join(CARDS_DIR, file), 'utf8');
-      res.writeHead(200, { 'Content-Type': 'image/svg+xml; charset=utf-8' });
+      res.writeHead(200, {
+        'Content-Type': 'image/svg+xml; charset=utf-8',
+        'Cache-Control': 'no-store',
+      });
       res.end(svg);
       return;
     }
