@@ -40,7 +40,7 @@
   <a href="https://github.com/shahmeer-pro"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img src="profile/cards/link-2-light.svg" alt="GitHub (@shahmeer-pro)" width="23%"/></picture></a>
   <a href="https://www.linkedin.com/in/shahmeer-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img src="profile/cards/link-3-light.svg" alt="LinkedIn (in/shahmeer-dev)" width="23%"/></picture></a>
   <a href="mailto:shah.meer.pro97@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg"><img src="profile/cards/link-4-light.svg" alt="Email (shah.meer.pro97@gmail.com)" width="23%"/></picture></a>
-</p>
+</p> 
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main — Everything up-to-date" width="100%"/></picture>
